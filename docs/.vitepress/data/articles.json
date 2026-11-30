@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-11-29T06:47:25.974Z",
+  "lastUpdated": "2026-11-30T07:30:25.578Z",
   "total": 40,
   "articles": [
     {
-      "_id": "纸鹿-0-1795934842605",
+      "_id": "纸鹿-4-1796023822270",
       "id": "https://blog.zhilu.site/2026/macos-ai-setup",
       "title": "我的macOS与AI环境配置偏好",
       "link": "https://blog.zhilu.site/2026/macos-ai-setup",
@@ -18,7 +18,7 @@
       }
     },
     {
-      "_id": "liushen-0-1795934843678",
+      "_id": "liushen-0-1796023823362",
       "id": "https://blog.liushen.fun/posts/05e5180f/",
       "title": "以少年之名，赴人间之约",
       "link": "https://blog.liushen.fun/posts/05e5180f/",
@@ -33,7 +33,7 @@
       }
     },
     {
-      "_id": "liushen-1-1795934843678",
+      "_id": "liushen-1-1796023823362",
       "id": "https://blog.liushen.fun/posts/6a6de263/",
       "title": "近期开发的四个开源项目",
       "link": "https://blog.liushen.fun/posts/6a6de263/",
@@ -48,7 +48,7 @@
       }
     },
     {
-      "_id": "絮语-0-1795934845474",
+      "_id": "絮语-0-1796023825077",
       "id": "https://www.wxuyu.top/2026/08/circlepage",
       "title": "朋友圈大改",
       "link": "https://www.wxuyu.top/2026/08/circlepage",
@@ -63,7 +63,7 @@
       }
     },
     {
-      "_id": "liushen-2-1795934843678",
+      "_id": "liushen-2-1796023823362",
       "id": "https://blog.liushen.fun/posts/b404081c/",
       "title": "AxonHub - 多模型API智能路由网关",
       "link": "https://blog.liushen.fun/posts/b404081c/",
@@ -78,7 +78,7 @@
       }
     },
     {
-      "_id": "liushen-3-1795934843678",
+      "_id": "liushen-3-1796023823362",
       "id": "https://blog.liushen.fun/posts/e4a369fc/",
       "title": "Cloudflare/Vercel项目推荐(6)",
       "link": "https://blog.liushen.fun/posts/e4a369fc/",
@@ -93,7 +93,7 @@
       }
     },
     {
-      "_id": "liushen-4-1795934843678",
+      "_id": "liushen-4-1796023823362",
       "id": "https://blog.liushen.fun/posts/67261b47/",
       "title": "vibe-coding个人实践",
       "link": "https://blog.liushen.fun/posts/67261b47/",
@@ -108,7 +108,7 @@
       }
     },
     {
-      "_id": "liushen-5-1795934843678",
+      "_id": "liushen-5-1796023823362",
       "id": "https://blog.liushen.fun/posts/acf06c11/",
       "title": "建站四年，从Hexo换到Astro",
       "link": "https://blog.liushen.fun/posts/acf06c11/",
@@ -123,7 +123,7 @@
       }
     },
     {
-      "_id": "liushen-6-1795934843678",
+      "_id": "liushen-6-1796023823362",
       "id": "https://blog.liushen.fun/posts/1968ba6c/",
       "title": "黔山赴夏，清风入怀",
       "link": "https://blog.liushen.fun/posts/1968ba6c/",
@@ -138,7 +138,7 @@
       }
     },
     {
-      "_id": "纸鹿-1-1795934842606",
+      "_id": "纸鹿-6-1796023822270",
       "id": "https://blog.zhilu.site/2026/out-of-campus",
       "title": "不在大学",
       "link": "https://blog.zhilu.site/2026/out-of-campus",
@@ -153,7 +153,7 @@
       }
     },
     {
-      "_id": "絮语-1-1795934845474",
+      "_id": "絮语-1-1796023825077",
       "id": "https://www.wxuyu.top/2026/04/nuxtserviceworker",
       "title": "用元宝写一个ServiceWorker",
       "link": "https://www.wxuyu.top/2026/04/nuxtserviceworker",
@@ -168,7 +168,7 @@
       }
     },
     {
-      "_id": "絮语-2-1795934845474",
+      "_id": "絮语-2-1796023825077",
       "id": "https://www.wxuyu.top/2026/04/nuxthotpage",
       "title": "用Codex写一个热搜页面",
       "link": "https://www.wxuyu.top/2026/04/nuxthotpage",
@@ -183,7 +183,7 @@
       }
     },
     {
-      "_id": "絮语-3-1795934845474",
+      "_id": "絮语-3-1796023825077",
       "id": "https://www.wxuyu.top/2026/04/essaynuxtpage",
       "title": "说说页面（Nuxt版本）",
       "link": "https://www.wxuyu.top/2026/04/essaynuxtpage",
@@ -198,7 +198,7 @@
       }
     },
     {
-      "_id": "liushen-7-1795934843678",
+      "_id": "liushen-7-1796023823362",
       "id": "https://blog.liushen.fun/posts/381a41ac/",
       "title": "ChronoFrame - 一款优雅的瀑布流相册系统",
       "link": "https://blog.liushen.fun/posts/381a41ac/",
@@ -213,7 +213,7 @@
       }
     },
     {
-      "_id": "絮语-4-1795934845474",
+      "_id": "絮语-4-1796023825078",
       "id": "https://www.wxuyu.top/2026/03/steamgamepage",
       "title": "游戏展示页面",
       "link": "https://www.wxuyu.top/2026/03/steamgamepage",
@@ -228,7 +228,7 @@
       }
     },
     {
-      "_id": "纸鹿-2-1795934842606",
+      "_id": "纸鹿-7-1796023822270",
       "id": "https://blog.zhilu.site/2026/beijing-intern",
       "title": "北京实习300天",
       "link": "https://blog.zhilu.site/2026/beijing-intern",
@@ -243,7 +243,7 @@
       }
     },
     {
-      "_id": "絮语-5-1795934845474",
+      "_id": "絮语-5-1796023825078",
       "id": "https://www.wxuyu.top/2026/03/footernuxtmeihua",
       "title": "页脚魔改(Nuxt版本)",
       "link": "https://www.wxuyu.top/2026/03/footernuxtmeihua",
@@ -258,7 +258,7 @@
       }
     },
     {
-      "_id": "liushen-8-1795934843678",
+      "_id": "liushen-8-1796023823362",
       "id": "https://blog.liushen.fun/posts/eabede01/",
       "title": "兰空图床深度美化",
       "link": "https://blog.liushen.fun/posts/eabede01/",
@@ -273,7 +273,7 @@
       }
     },
     {
-      "_id": "纸鹿-3-1795934842606",
+      "_id": "纸鹿-8-1796023822270",
       "id": "https://blog.zhilu.site/2026/buy-right",
       "title": "实习后买了一堆东西",
       "link": "https://blog.zhilu.site/2026/buy-right",
@@ -288,7 +288,7 @@
       }
     },
     {
-      "_id": "liushen-9-1795934843678",
+      "_id": "liushen-9-1796023823362",
       "id": "https://blog.liushen.fun/posts/ed97d31c/",
       "title": "年味",
       "link": "https://blog.liushen.fun/posts/ed97d31c/",
@@ -303,7 +303,7 @@
       }
     },
     {
-      "_id": "絮语-7-1795934845474",
+      "_id": "絮语-7-1796023825078",
       "id": "https://www.wxuyu.top/2026/02/wutheringwavespostwidget",
       "title": "【鸣潮】档案文章组件",
       "link": "https://www.wxuyu.top/2026/02/wutheringwavespostwidget",
@@ -318,7 +318,7 @@
       }
     },
     {
-      "_id": "絮语-8-1795934845474",
+      "_id": "絮语-8-1796023825078",
       "id": "https://www.wxuyu.top/2026/02/musicinstall",
       "title": "【本地+云端】搭建道理鱼音乐",
       "link": "https://www.wxuyu.top/2026/02/musicinstall",
@@ -333,7 +333,7 @@
       }
     },
     {
-      "_id": "絮语-9-1795934845474",
+      "_id": "絮语-9-1796023825078",
       "id": "https://www.wxuyu.top/2026/02/fnosinstall",
       "title": "给老MAC升级为飞牛OS",
       "link": "https://www.wxuyu.top/2026/02/fnosinstall",
@@ -348,7 +348,7 @@
       }
     },
     {
-      "_id": "絮语-6-1795934845474",
+      "_id": "絮语-6-1796023825078",
       "id": "https://www.wxuyu.top/2025/12/commentadd",
       "title": "评论优化",
       "link": "https://www.wxuyu.top/2025/12/commentadd",
@@ -363,7 +363,7 @@
       }
     },
     {
-      "_id": "鹊楠-0-1795934844745",
+      "_id": "鹊楠-0-1796023824418",
       "id": "https://blog.quenan.cn/2025/new-laptop-setup",
       "title": "新笔记本的开荒",
       "link": "https://blog.quenan.cn/2025/new-laptop-setup",
@@ -378,7 +378,7 @@
       }
     },
     {
-      "_id": "鹊楠-1-1795934844745",
+      "_id": "鹊楠-1-1796023824418",
       "id": "https://blog.quenan.cn/2025/made-electron-setup-for-nsis",
       "title": "使用Nsis构建一个Electron应用安装包",
       "link": "https://blog.quenan.cn/2025/made-electron-setup-for-nsis",
@@ -393,7 +393,7 @@
       }
     },
     {
-      "_id": "鹊楠-2-1795934844745",
+      "_id": "鹊楠-2-1796023824418",
       "id": "https://blog.quenan.cn/2025/my-new-blog",
       "title": "我的新博客",
       "link": "https://blog.quenan.cn/2025/my-new-blog",
@@ -408,37 +408,7 @@
       }
     },
     {
-      "_id": "纸鹿-5-1795934842606",
-      "id": "https://blog.zhilu.site/2025/unpopular-blog-tech",
-      "title": "谈谈不受欢迎的博客技术特征",
-      "link": "https://blog.zhilu.site/2025/unpopular-blog-tech",
-      "date": "2025-10-07T08:06:46.000Z",
-      "author": "纸鹿",
-      "summary": "从弹窗干扰到服务滥用，文章剖析博客网站「自以为在优化，实则在添堵」的负面技术特征。 点击查看全文",
-      "source": {
-        "name": "纸鹿",
-        "website": "https://blog.zhilu.site/",
-        "avatar": "L33Z22L11",
-        "avatarType": "github"
-      }
-    },
-    {
-      "_id": "纸鹿-8-1795934842606",
-      "id": "https://blog.zhilu.site/2025/background-behavior",
-      "title": "我们的设备被拿来做了什么：软件的背景行为",
-      "link": "https://blog.zhilu.site/2025/background-behavior",
-      "date": "2025-08-17T17:16:02.000Z",
-      "author": "纸鹿",
-      "summary": "软件为了利益添加不合用户预期的「背景行为」，无论早晚都会暴雷。你我都可能是「背景行为」的波及者，你享受了免费，你的设备在为你打工。 点击查看全文",
-      "source": {
-        "name": "纸鹿",
-        "website": "https://blog.zhilu.site/",
-        "avatar": "L33Z22L11",
-        "avatarType": "github"
-      }
-    },
-    {
-      "_id": "纸鹿-4-1795934842606",
+      "_id": "纸鹿-9-1796023822270",
       "id": "https://blog.zhilu.site/2025/ai-abuse",
       "title": "生成式AI正在生成",
       "link": "https://blog.zhilu.site/2025/ai-abuse",
@@ -453,37 +423,7 @@
       }
     },
     {
-      "_id": "纸鹿-6-1795934842606",
-      "id": "https://blog.zhilu.site/2025/font-tips",
-      "title": "前端字体二三事",
-      "link": "https://blog.zhilu.site/2025/font-tips",
-      "date": "2025-04-16T00:49:50.000Z",
-      "author": "纸鹿",
-      "summary": "前端字体排版有许多细节需要注意，文章从我的实际开发经验出发，介绍合成字形、对齐技巧、排版优化，以及自己的一些踩坑心得。 点击查看全文",
-      "source": {
-        "name": "纸鹿",
-        "website": "https://blog.zhilu.site/",
-        "avatar": "L33Z22L11",
-        "avatarType": "github"
-      }
-    },
-    {
-      "_id": "纸鹿-9-1795934842606",
-      "id": "https://blog.zhilu.site/2025/dark-mode-guide",
-      "title": "深色模式开发的最佳实践",
-      "link": "https://blog.zhilu.site/2025/dark-mode-guide",
-      "date": "2025-04-14T02:07:16.000Z",
-      "author": "纸鹿",
-      "summary": "前端深色模式不止于 prefers-color-scheme，完整解析自动检测、手动切换的实现方案，解决闪屏、样式冲突、变量管理等常见痛点，提供稳健的深色模式最佳实践。 点击查看全文",
-      "source": {
-        "name": "纸鹿",
-        "website": "https://blog.zhilu.site/",
-        "avatar": "L33Z22L11",
-        "avatarType": "github"
-      }
-    },
-    {
-      "_id": "鹊楠-6-1795934844745",
+      "_id": "鹊楠-6-1796023824418",
       "id": "https://blog.quenan.cn/2024/codezkgb",
       "title": "代码块展开关闭动画",
       "link": "https://blog.quenan.cn/2024/codezkgb",
@@ -498,22 +438,7 @@
       }
     },
     {
-      "_id": "纸鹿-7-1795934842606",
-      "id": "https://blog.zhilu.site/2024/vitepress-enhancement",
-      "title": "VitePress 不完全优化指南",
-      "link": "https://blog.zhilu.site/2024/vitepress-enhancement",
-      "date": "2024-11-03T09:54:50.000Z",
-      "author": "纸鹿",
-      "summary": "VitePress 的基本使用与定制技巧，涵盖项目初始化、汉化配置、图标引入、自定义主题等内容，旨在利用 VitePress 构建美观、高效的静态站点。 点击查看全文",
-      "source": {
-        "name": "纸鹿",
-        "website": "https://blog.zhilu.site/",
-        "avatar": "L33Z22L11",
-        "avatarType": "github"
-      }
-    },
-    {
-      "_id": "鹊楠-7-1795934844745",
+      "_id": "鹊楠-7-1796023824418",
       "id": "https://blog.quenan.cn/2024/hexochat",
       "title": "外挂标签之聊天记录",
       "link": "https://blog.quenan.cn/2024/hexochat",
@@ -528,7 +453,22 @@
       }
     },
     {
-      "_id": "鹊楠-9-1795934844745",
+      "_id": "纸鹿-3-1796023822270",
+      "id": "https://blog.zhilu.site/2024/windows-terminal",
+      "title": "Windows 终端体验优化指南",
+      "link": "https://blog.zhilu.site/2024/windows-terminal",
+      "date": "2024-06-16T14:48:57.000Z",
+      "author": "纸鹿",
+      "summary": "一篇优化 Windows Terminal 体验的指南，涵盖 PowerShell 增强、Oh My Posh 主题配置、集成 Git Bash 以及终端美化等方面。 点击查看全文",
+      "source": {
+        "name": "纸鹿",
+        "website": "https://blog.zhilu.site/",
+        "avatar": "L33Z22L11",
+        "avatarType": "github"
+      }
+    },
+    {
+      "_id": "鹊楠-9-1796023824418",
       "id": "https://blog.quenan.cn/2024/installdolby",
       "title": "免费安装杜比全景声",
       "link": "https://blog.quenan.cn/2024/installdolby",
@@ -543,7 +483,7 @@
       }
     },
     {
-      "_id": "鹊楠-5-1795934844745",
+      "_id": "鹊楠-5-1796023824418",
       "id": "https://blog.quenan.cn/2024/bfnav",
       "title": "自用的bf导航栏魔改",
       "link": "https://blog.quenan.cn/2024/bfnav",
@@ -558,7 +498,7 @@
       }
     },
     {
-      "_id": "鹊楠-4-1795934844745",
+      "_id": "鹊楠-4-1796023824418",
       "id": "https://blog.quenan.cn/2024/artitalkinbf",
       "title": "在bf中部署Artitalk说说",
       "link": "https://blog.quenan.cn/2024/artitalkinbf",
@@ -573,7 +513,7 @@
       }
     },
     {
-      "_id": "鹊楠-8-1795934844745",
+      "_id": "鹊楠-8-1796023824418",
       "id": "https://blog.quenan.cn/2024/inputcss",
       "title": "纯Css实现Input的动画样式",
       "link": "https://blog.quenan.cn/2024/inputcss",
@@ -588,7 +528,7 @@
       }
     },
     {
-      "_id": "鹊楠-3-1795934844745",
+      "_id": "鹊楠-3-1796023824418",
       "id": "https://blog.quenan.cn/2024/activateidm",
       "title": "IDM激活，理论永久",
       "link": "https://blog.quenan.cn/2024/activateidm",
@@ -600,6 +540,66 @@
         "website": "https://blog.quenan.cn/",
         "avatar": "2869505042",
         "avatarType": "qq"
+      }
+    },
+    {
+      "_id": "纸鹿-0-1796023822269",
+      "id": "https://blog.zhilu.site/2023/ssh-key-login",
+      "title": "SSH 免密登录",
+      "link": "https://blog.zhilu.site/2023/ssh-key-login",
+      "date": "2023-12-25T08:15:00.000Z",
+      "author": "纸鹿",
+      "summary": "生成SSH密钥，启用公钥认证，将公钥添加至授权列表，实现 Windows/Linux/GitHub SSH 免密登录。 点击查看全文",
+      "source": {
+        "name": "纸鹿",
+        "website": "https://blog.zhilu.site/",
+        "avatar": "L33Z22L11",
+        "avatarType": "github"
+      }
+    },
+    {
+      "_id": "纸鹿-5-1796023822270",
+      "id": "https://blog.zhilu.site/2023/termux-guide",
+      "title": "Termux 简单指南",
+      "link": "https://blog.zhilu.site/2023/termux-guide",
+      "date": "2023-11-13T13:50:08.000Z",
+      "author": "纸鹿",
+      "summary": "Termux 安装、配置 SSH，切换国内源，安装 ZSH、X11 图形界面，探索更多可能性。 点击查看全文",
+      "source": {
+        "name": "纸鹿",
+        "website": "https://blog.zhilu.site/",
+        "avatar": "L33Z22L11",
+        "avatarType": "github"
+      }
+    },
+    {
+      "_id": "纸鹿-2-1796023822270",
+      "id": "https://blog.zhilu.site/2023/windows-setup-guide",
+      "title": "Windows 安装指南",
+      "link": "https://blog.zhilu.site/2023/windows-setup-guide",
+      "date": "2023-09-24T04:00:00.000Z",
+      "author": "纸鹿",
+      "summary": "使用 Ventoy、微 PE、Dism++ 安装系统，绕过账户限制并激活 Office 与 Windows，合理分区布局使数据安全有序。 点击查看全文",
+      "source": {
+        "name": "纸鹿",
+        "website": "https://blog.zhilu.site/",
+        "avatar": "L33Z22L11",
+        "avatarType": "github"
+      }
+    },
+    {
+      "_id": "纸鹿-1-1796023822270",
+      "id": "https://blog.zhilu.site/2023/vscode-simple-config",
+      "title": "VS Code 简单配置项",
+      "link": "https://blog.zhilu.site/2023/vscode-simple-config",
+      "date": "2023-04-13T12:05:50.000Z",
+      "author": "纸鹿",
+      "summary": "简单配置 VS Code，启用字体连字、平滑滚动、自动换行等功能，并提供了前端实用配置和常用快捷键，提升编辑器体验。 点击查看全文",
+      "source": {
+        "name": "纸鹿",
+        "website": "https://blog.zhilu.site/",
+        "avatar": "L33Z22L11",
+        "avatarType": "github"
       }
     }
   ]
