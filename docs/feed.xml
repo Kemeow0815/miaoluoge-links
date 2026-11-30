@@ -11,7 +11,7 @@
     <copyright>© 2026 克喵の友链屋</copyright>
     <managingEditor>Kemeow0815</managingEditor>
     <webMaster>Kemeow0815</webMaster>
-    <lastBuildDate>Mon, 30 Nov 2026 05:57:41 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:46:02 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://www.268682.xyz/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -258,48 +258,12 @@
       <source url="https://blog.quenan.cn/">鹊楠</source>
     </item>
     <item>
-      <title>谈谈不受欢迎的博客技术特征</title>
-      <link>https://blog.zhilu.site/2025/unpopular-blog-tech</link>
-      <description>从弹窗干扰到服务滥用，文章剖析博客网站「自以为在优化，实则在添堵」的负面技术特征。 点击查看全文</description>
-      <author>纸鹿 (https://blog.zhilu.site/)</author>
-      <pubDate>Tue, 07 Oct 2025 08:06:46 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.zhilu.site/2025/unpopular-blog-tech</guid>
-      <source url="https://blog.zhilu.site/">纸鹿</source>
-    </item>
-    <item>
-      <title>我们的设备被拿来做了什么：软件的背景行为</title>
-      <link>https://blog.zhilu.site/2025/background-behavior</link>
-      <description>软件为了利益添加不合用户预期的「背景行为」，无论早晚都会暴雷。你我都可能是「背景行为」的波及者，你享受了免费，你的设备在为你打工。 点击查看全文</description>
-      <author>纸鹿 (https://blog.zhilu.site/)</author>
-      <pubDate>Sun, 17 Aug 2025 17:16:02 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.zhilu.site/2025/background-behavior</guid>
-      <source url="https://blog.zhilu.site/">纸鹿</source>
-    </item>
-    <item>
       <title>生成式AI正在生成</title>
       <link>https://blog.zhilu.site/2025/ai-abuse</link>
       <description>2025年初我对AI内容泛滥感到不适，但察觉内容空洞的人只有少数。生成式AI在2025一整年迭代太快，以至于2026年初整理好的这些文字显得有些过时。 点击查看全文</description>
       <author>纸鹿 (https://blog.zhilu.site/)</author>
       <pubDate>Tue, 10 Jun 2025 13:52:43 GMT</pubDate>
       <guid isPermaLink="true">https://blog.zhilu.site/2025/ai-abuse</guid>
-      <source url="https://blog.zhilu.site/">纸鹿</source>
-    </item>
-    <item>
-      <title>前端字体二三事</title>
-      <link>https://blog.zhilu.site/2025/font-tips</link>
-      <description>前端字体排版有许多细节需要注意，文章从我的实际开发经验出发，介绍合成字形、对齐技巧、排版优化，以及自己的一些踩坑心得。 点击查看全文</description>
-      <author>纸鹿 (https://blog.zhilu.site/)</author>
-      <pubDate>Wed, 16 Apr 2025 00:49:50 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.zhilu.site/2025/font-tips</guid>
-      <source url="https://blog.zhilu.site/">纸鹿</source>
-    </item>
-    <item>
-      <title>深色模式开发的最佳实践</title>
-      <link>https://blog.zhilu.site/2025/dark-mode-guide</link>
-      <description>前端深色模式不止于 prefers-color-scheme，完整解析自动检测、手动切换的实现方案，解决闪屏、样式冲突、变量管理等常见痛点，提供稳健的深色模式最佳实践。 点击查看全文</description>
-      <author>纸鹿 (https://blog.zhilu.site/)</author>
-      <pubDate>Mon, 14 Apr 2025 02:07:16 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.zhilu.site/2025/dark-mode-guide</guid>
       <source url="https://blog.zhilu.site/">纸鹿</source>
     </item>
     <item>
@@ -312,15 +276,6 @@
       <source url="https://blog.quenan.cn/">鹊楠</source>
     </item>
     <item>
-      <title>VitePress 不完全优化指南</title>
-      <link>https://blog.zhilu.site/2024/vitepress-enhancement</link>
-      <description>VitePress 的基本使用与定制技巧，涵盖项目初始化、汉化配置、图标引入、自定义主题等内容，旨在利用 VitePress 构建美观、高效的静态站点。 点击查看全文</description>
-      <author>纸鹿 (https://blog.zhilu.site/)</author>
-      <pubDate>Sun, 03 Nov 2024 09:54:50 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.zhilu.site/2024/vitepress-enhancement</guid>
-      <source url="https://blog.zhilu.site/">纸鹿</source>
-    </item>
-    <item>
       <title>外挂标签之聊天记录</title>
       <link>https://blog.quenan.cn/2024/hexochat</link>
       <description>这篇文章描述了如何在Butterfly中实现聊天记录样式的外挂标签 点击查看全文</description>
@@ -328,6 +283,15 @@
       <pubDate>Fri, 20 Sep 2024 14:10:31 GMT</pubDate>
       <guid isPermaLink="true">https://blog.quenan.cn/2024/hexochat</guid>
       <source url="https://blog.quenan.cn/">鹊楠</source>
+    </item>
+    <item>
+      <title>Windows 终端体验优化指南</title>
+      <link>https://blog.zhilu.site/2024/windows-terminal</link>
+      <description>一篇优化 Windows Terminal 体验的指南，涵盖 PowerShell 增强、Oh My Posh 主题配置、集成 Git Bash 以及终端美化等方面。 点击查看全文</description>
+      <author>纸鹿 (https://blog.zhilu.site/)</author>
+      <pubDate>Sun, 16 Jun 2024 14:48:57 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.zhilu.site/2024/windows-terminal</guid>
+      <source url="https://blog.zhilu.site/">纸鹿</source>
     </item>
     <item>
       <title>免费安装杜比全景声</title>
@@ -373,6 +337,42 @@
       <pubDate>Tue, 27 Feb 2024 12:55:35 GMT</pubDate>
       <guid isPermaLink="true">https://blog.quenan.cn/2024/activateidm</guid>
       <source url="https://blog.quenan.cn/">鹊楠</source>
+    </item>
+    <item>
+      <title>SSH 免密登录</title>
+      <link>https://blog.zhilu.site/2023/ssh-key-login</link>
+      <description>生成SSH密钥，启用公钥认证，将公钥添加至授权列表，实现 Windows/Linux/GitHub SSH 免密登录。 点击查看全文</description>
+      <author>纸鹿 (https://blog.zhilu.site/)</author>
+      <pubDate>Mon, 25 Dec 2023 08:15:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.zhilu.site/2023/ssh-key-login</guid>
+      <source url="https://blog.zhilu.site/">纸鹿</source>
+    </item>
+    <item>
+      <title>Termux 简单指南</title>
+      <link>https://blog.zhilu.site/2023/termux-guide</link>
+      <description>Termux 安装、配置 SSH，切换国内源，安装 ZSH、X11 图形界面，探索更多可能性。 点击查看全文</description>
+      <author>纸鹿 (https://blog.zhilu.site/)</author>
+      <pubDate>Mon, 13 Nov 2023 13:50:08 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.zhilu.site/2023/termux-guide</guid>
+      <source url="https://blog.zhilu.site/">纸鹿</source>
+    </item>
+    <item>
+      <title>Windows 安装指南</title>
+      <link>https://blog.zhilu.site/2023/windows-setup-guide</link>
+      <description>使用 Ventoy、微 PE、Dism++ 安装系统，绕过账户限制并激活 Office 与 Windows，合理分区布局使数据安全有序。 点击查看全文</description>
+      <author>纸鹿 (https://blog.zhilu.site/)</author>
+      <pubDate>Sun, 24 Sep 2023 04:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.zhilu.site/2023/windows-setup-guide</guid>
+      <source url="https://blog.zhilu.site/">纸鹿</source>
+    </item>
+    <item>
+      <title>VS Code 简单配置项</title>
+      <link>https://blog.zhilu.site/2023/vscode-simple-config</link>
+      <description>简单配置 VS Code，启用字体连字、平滑滚动、自动换行等功能，并提供了前端实用配置和常用快捷键，提升编辑器体验。 点击查看全文</description>
+      <author>纸鹿 (https://blog.zhilu.site/)</author>
+      <pubDate>Thu, 13 Apr 2023 12:05:50 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.zhilu.site/2023/vscode-simple-config</guid>
+      <source url="https://blog.zhilu.site/">纸鹿</source>
     </item>
   </channel>
 </rss>
