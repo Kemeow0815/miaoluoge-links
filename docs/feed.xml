@@ -11,9 +11,18 @@
     <copyright>© 2026 克喵の友链屋</copyright>
     <managingEditor>Kemeow0815</managingEditor>
     <webMaster>Kemeow0815</webMaster>
-    <lastBuildDate>Mon, 21 Dec 2026 03:50:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:28:49 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://www.268682.xyz/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>从构建稳定到体验收敛：Nuxt 4 博客近期优化复盘</title>
+      <link>https://blog.minexine.com/2026/12/nuxt-blog-optimization-review</link>
+      <description>记录本轮博客在构建稳定性、IPX 图片管线、首屏性能、控制台、评论区与小说 Wiki 上的优化过程，以及可以复用的经验。 点击查看全文</description>
+      <author>絮语 (https://www.wxuyu.top)</author>
+      <pubDate>Sun, 20 Dec 2026 15:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.minexine.com/2026/12/nuxt-blog-optimization-review</guid>
+      <source url="https://www.wxuyu.top">絮语</source>
+    </item>
     <item>
       <title>我的macOS与AI环境配置偏好</title>
       <link>https://blog.zhilu.site/2026/macos-ai-setup</link>
@@ -210,15 +219,6 @@
       <author>絮语 (https://www.wxuyu.top)</author>
       <pubDate>Wed, 04 Feb 2026 02:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://blog.minexine.com/2026/02/musicinstall</guid>
-      <source url="https://www.wxuyu.top">絮语</source>
-    </item>
-    <item>
-      <title>给老MAC升级为飞牛OS</title>
-      <link>https://blog.minexine.com/2026/02/fnosinstall</link>
-      <description>该文章主要写了对于低价机器的试水，并提醒是超开类型的机器。在测试的过程中发现机器性能较高，且展示出机器的具体价格，并单独列出只有精简版未采用完整版测试。 点击查看全文</description>
-      <author>絮语 (https://www.wxuyu.top)</author>
-      <pubDate>Tue, 03 Feb 2026 02:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.minexine.com/2026/02/fnosinstall</guid>
       <source url="https://www.wxuyu.top">絮语</source>
     </item>
     <item>
